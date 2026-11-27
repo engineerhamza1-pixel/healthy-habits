@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عاداتي الصحية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🌿 عاداتي الصحية</h1>
+    <p>صحتك تبدأ من عاداتك اليومية</p>
+</header>
+
+<nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#food">التغذية الصحية</a>
+    <a href="#sport">النشاط البدني</a>
+    <a href="#sleep">النوم الصحي</a>
+    <a href="#water">شرب الماء</a>
+    <a href="#tips">نصائح صحية</a>
+    <a href="#habits">عاداتي اليومية</a>
+</nav>
+
+<section id="home">
+    <h2>💚 أهلاً بك في عالم الصحة!</h2>
+    <p>
+        العادات الصحية اليومية هي سر الحياة السعيدة،
+        فهي تساعدنا على المحافظة على صحتنا،
+        وزيادة نشاطنا والشعور بالحيوية.
+    </p>
+    <p>
+        ابدأ يومك بعادة صحية صغيرة، واجعل صحتك
+        من أهم أولوياتك.
+    </p>
+    <div class="welcome">🌱 صحتك مسؤوليتك، فاعتنِ بها!</div>
+</section>
+
+<section id="food">
+    <h2>🍓 التغذية الصحية</h2>
+    <img src="https://images.unsplash.com/photo-1648912607168-88b8db633771?w=800"
+         alt="جرانولا وزبادي وفراولة">
+    <p>
+        تساعد التغذية الصحية على نمو الجسم وتقويته،
+        لذلك احرص على تناول الوجبات المتوازنة
+        والفواكه والأطعمة المفيدة.
+    </p>
+</section>
+
+<section id="sport">
+    <h2>🏃 النشاط البدني</h2>
+    <img src="https://images.unsplash.com/photo-1767611094260-1f5565e6d815?w=800"
+         alt="تمارين اليوغا">
+    <p>
+        تساعد الرياضة على تقوية العضلات وتحسين
+        صحة القلب وزيادة النشاط، لذلك حاول ممارسة
+        المشي والتمارين الرياضية يومياً.
+    </p>
+</section>
+
+<section id="sleep">
+    <h2>🌙 النوم الصحي</h2>
+    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800"
+         alt="غرفة نوم مريحة">
+    <p>
+        يساعد النوم المنتظم على راحة الجسم والعقل،
+        ويمنحنا الطاقة اللازمة للقيام بأعمالنا
+        خلال اليوم.
+    </p>
+</section>
+
+<section id="water">
+    <h2>💧 شرب الماء</h2>
+    <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=800"
+         alt="كوب ماء">
+    <p>
+        الماء ضروري لصحة الجسم، فهو يساعد على
+        تنظيم درجة الحرارة ونقل العناصر الغذائية،
+        لذلك احرص على شرب الماء بانتظام خلال اليوم.
+    </p>
+</section>
+
+<section id="tips">
+    <h2>🌸 نصائح صحية</h2>
+    <img src="https://images.unsplash.com/photo-1778765412357-1716ca013509?w=800"
+         alt="العناية بالنفس">
+    <p>
+        حافظ على نظافتك الشخصية، ونظم وقتك،
+        وابتعد عن السهر الطويل، وخصص وقتاً للراحة
+        والاستمتاع بالأنشطة المفيدة.
+    </p>
+</section>
+
+<section id="habits">
+    <h2>📋 جدول عاداتي الصحية اليومية</h2>
+    <p>ضع علامة أمام العادات التي أنجزتها اليوم:</p>
+
+    <div class="habit-list">
+        <label><input type="checkbox" class="habit"> تناولت وجبة إفطار صحية 🍎</label>
+        <label><input type="checkbox" class="habit"> شربت كمية كافية من الماء 💧</label>
+        <label><input type="checkbox" class="habit"> مارست الرياضة أو المشي 🏃</label>
+        <label><input type="checkbox" class="habit"> تناولت طعاماً متوازناً 🥗</label>
+        <label><input type="checkbox" class="habit"> نمت في وقت مناسب 🌙</label>
+        <label><input type="checkbox" class="habit"> خصصت وقتاً للراحة 🧘</label>
+    </div>
+
+    <div class="progress-box">
+        <p>إنجازك اليومي:</p>
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+        <h3 id="progressText">أنجزت 0 من 6 عادات</h3>
+    </div>
+</section>
+
+<footer>
+    <h3>🌿 صحتك كنزك، فحافظ عليه كل يوم</h3>
+    <p>معاً نحو حياة صحية وسعيدة 💚</p>
+</footer>
+
+<script>
+
+// إظهار وإخفاء الفقرات عند الضغط على الصور
+
+document.querySelectorAll("section img").forEach(function(image) {
+    image.addEventListener("click", function() {
+        let paragraph = image.nextElementSibling;
+
+        if (paragraph && paragraph.tagName === "P") {
+            paragraph.style.display =
+                paragraph.style.display === "block" ? "none" : "block";
+        }
+    });
+});
+
+// حساب العادات الصحية المنجزة
+
+let habits = document.querySelectorAll(".habit");
+
+habits.forEach(function(habit) {
+    habit.addEventListener("change", updateProgress);
+});
+
+function updateProgress() {
+    let completed = document.querySelectorAll(".habit:checked").length;
+    let total = habits.length;
+    let percentage = (completed / total) * 100;
+
+    document.getElementById("progressBar").style.width =
+        percentage + "%";
+
+    document.getElementById("progressText").textContent =
+        "أنجزت " + completed + " من " + total + " عادات";
+}
+
+</script>
+
+</body>
+</html>

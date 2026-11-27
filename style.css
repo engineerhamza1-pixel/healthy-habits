@@ -1,0 +1,227 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e8d8bd;
+    color: #294936;
+    direction: rtl;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(135deg, #315b3e, #91b99a);
+    color: white;
+    padding: 45px 15px;
+}
+
+header h1 {
+    font-size: 42px;
+    text-shadow: 2px 3px 5px #315b3e;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 20px;
+}
+
+nav {
+    background-color: #dcebdc;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    display: inline-block;
+    color: #315b3e;
+    text-decoration: none;
+    margin: 7px;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    background-color: #477b59;
+}
+
+section {
+    background: linear-gradient(white, #f7faf5);
+    margin: 30px auto;
+    padding: 35px;
+    width: 85%;
+    border-radius: 22px;
+    box-shadow: 0 3px 10px #cccccc;
+    transition: 0.3s;
+    scroll-margin-top: 90px;
+}
+
+section:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px #c5d8c5;
+}
+
+h2 {
+    color: #477b59;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 18px;
+    color: #526b57;
+    line-height: 2;
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+section img {
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 25px;
+    margin: 25px auto;
+    display: block;
+    box-shadow: 0 5px 15px #b8cbb8;
+    border: 4px solid #e5eddf;
+    cursor: pointer;
+}
+
+/* إخفاء الفقرات حتى الضغط على الصورة */
+
+section img + p {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #edf5e9;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.welcome {
+    background-color: #e8f1e5;
+    color: #477b59;
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 22px;
+    margin-top: 25px;
+}
+
+/* جدول العادات اليومية */
+
+.habit-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+.habit-list label {
+    background-color: #edf5e9;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: right;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.habit-list label:hover {
+    background-color: #dcebdc;
+    transform: translateX(-4px);
+}
+
+.habit-list input {
+    width: 18px;
+    height: 18px;
+    accent-color: #477b59;
+    vertical-align: middle;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* شريط الإنجاز */
+
+.progress-box {
+    background-color: #f0f5ec;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+
+.progress {
+    width: 100%;
+    max-width: 500px;
+    height: 20px;
+    background-color: #d8e5d5;
+    border-radius: 20px;
+    margin: 15px auto;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #477b59, #91b99a);
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+
+#progressText {
+    color: #477b59;
+}
+
+footer {
+    background: linear-gradient(135deg, #315b3e, #91b99a);
+    color: white;
+    padding: 30px;
+    margin-top: 50px;
+    border-radius: 25px 25px 0 0;
+    font-size: 18px;
+    box-shadow: 0 -3px 12px #d0dfd0;
+}
+
+footer p {
+    color: white;
+}
+
+/* تنسيق الهواتف */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    section {
+        width: 92%;
+        padding: 20px;
+    }
+
+    section img {
+        max-width: 100%;
+        height: 200px;
+    }
+
+    .habit-list label {
+        font-size: 16px;
+    }
+}
